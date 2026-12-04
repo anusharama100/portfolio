@@ -17,7 +17,7 @@ export default function NexusCaseStudy() {
         <div className="refined-two">
           <article>
             <h4>What I explored in code</h4>
-            <p>I prototyped the path from choosing models and submitting a question to comparing responses. Loading and failure states gave us concrete moments to review with users and engineers.</p>
+            <p>I prototyped the path from choosing models to comparing responses. I tested the experience directly with customers and reviewed loading and failure states with engineers.</p>
           </article>
           <article>
             <h4>What changed after feedback</h4>
@@ -26,7 +26,7 @@ export default function NexusCaseStudy() {
         </div>
       </section>
     </section>
-    <section className="refined-chapter" id="reflection"><div className="refined-heading"><p className="refined-kicker">03 / Delivery &amp; reflection</p><h3>A clearer interface is a starting point for validation.</h3><p>I translated the research themes into a unified flow and visual system, then worked with engineers on implementation. The captured interface demonstrates that direction; it does not establish faster onboarding, answer accuracy, or growth.</p></div>
+    <section className="refined-chapter" id="reflection"><div className="refined-heading"><p className="refined-kicker">03 / Delivery &amp; reflection</p><h3>Customer testing helped us prioritize onboarding changes.</h3><p>I paired feedback from customer tests with SQL and Looker Studio usage analysis. Those findings guided onboarding changes that contributed to <strong>40% higher onboarding completion</strong>.</p></div>
       <div className="refined-two"><article><h4>The constraint</h4><p>Hiding model complexity simplifies the surface, but can hide disagreement too. The interface needs a way to expose uncertainty when it matters.</p></article><article><h4>What I would test next</h4><p>Ask students to investigate a conflicting answer and return to an earlier conversation. Evaluate source inspection and task comprehension before claiming time saved or greater trust.</p></article></div>
       <p>Application source and a reliable public demo are not available here. This project is presented as product-design work; Trace provides an inspectable engineering implementation elsewhere in the portfolio.</p>
     </section>

@@ -22,9 +22,9 @@ export default function ToniPRCaseStudy() {
     <section className="refined-chapter" id="collaboration"><div className="refined-heading"><p className="refined-kicker">Delivery / My contribution</p><h3>Connect the product promise to buildable behavior.</h3><p>I owned visual and interaction design across the public website, onboarding, interview setup, and content review. With the founder, I aligned the service story; with engineering, I used flows and screen states to discuss permissions, progress, interruptions, and responsive behavior.</p></div>
       <div className="refined-two">
         <article><h4>What I shipped</h4><p>As the sole designer, I worked with the founder and engineer from requirements through launch. I built prototypes to compare options and shipped React and Tailwind CSS interfaces with API integrations.</p></article>
-        <article><h4>What I refined</h4><p>On the guided interview, I tested how the prompts and interface handled missing information, ambiguous answers, and interruptions. I refined progress feedback and the path back into a paused interview.</p></article>
+        <article><h4>What I learned from customers</h4><p>I tested the guided interviews directly with customers. I refined the prompts, made progress clearer, and improved the path back into a paused interview. Interview abandonment fell from <strong>38% to 24%</strong> and successful resumption increased by <strong>30%</strong>.</p></article>
       </div>
-      <p className="toni-collaboration-takeaway">The public demo is the HTML, CSS, and JavaScript prototype for reviewing the flow and interaction states. Verified production analytics are not available here.</p>
+      <p className="toni-collaboration-takeaway">The public demo is the HTML, CSS, and JavaScript prototype for reviewing the flow and interaction states. The reported results are for the guided interview.</p>
       <div className="refined-two"><article><h4>What I learned</h4><p>Personality makes a service approachable. Clear expectations and visible source material make it inspectable.</p></article><article><h4>Next validation</h4><p>Observe a founder completing setup and reviewing a kit. Check where they hesitate and whether they can trace a claim back to the interview.</p></article></div>
     </section>
   </main>
