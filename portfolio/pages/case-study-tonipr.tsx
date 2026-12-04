@@ -9,13 +9,6 @@ export default function ToniPRCaseStudy() {
       <div className="toni-thesis-band refined-note"><strong>The design problem</strong><p>Explain what someone will receive and what they need to do, before asking them to record.</p></div>
       <Screen src="/tonipr/previews/three-step-workflow.jpg" alt="ToniPR website explaining set your goal, chat with Toni, and get your content kit" caption="Decision 01 · A three-step explanation connects the effort to the deliverable." />
       <div className="refined-two"><article><h4>Why this approach</h4><p>Leading with the content kit gives users a concrete outcome. Showing the steps makes an unfamiliar service easier to evaluate.</p></article><article><h4>The tradeoff</h4><p>A character brings warmth, but cannot carry the explanation alone. Clear labels and the time commitment do the practical work.</p></article></div>
-      <section aria-labelledby="tonipr-pricing-title">
-        <div className="refined-note">
-          <h3 id="tonipr-pricing-title">Show what a single session buys.</h3>
-          <p>I designed the pricing page so founders could quickly choose between buying one PR kit and signing up for a year of interviews. I showed what every session includes once, then used side-by-side cards to explain what changes with a membership.</p>
-        </div>
-        <Screen src="/tonipr/case-study/pricing.png" alt="ToniPR pricing page with shared session deliverables above side-by-side Starter PR Kit and Visibility Membership cards" caption="Pricing page design · One-time purchase and annual membership." />
-      </section>
     </section>
     <section className="refined-chapter" id="interview-design"><div className="refined-heading"><p className="refined-kicker">02 / Prepare the conversation</p><h3>Help users give useful input without writing a brief.</h3><p>I designed the dashboard and setup around a sequence of bounded choices: goal, focus, voice, and recording conditions. The selected direction gives the interview structure while keeping the person’s own expertise central.</p></div>
       <ToniProductSlideshow />
