@@ -31,8 +31,8 @@ const projectCatalog = [
     title: "Making the complex cloud feel clear.",
     type: "Cloud infrastructure",
     description:
-      "Product design internship: a reusable first-run guidance system, from interface audit and design decisions to engineering handoff.",
-    tags: ["Interface systems", "Engineering collaboration"],
+      "I designed and shipped cloud-console improvements and prototyped how teams could investigate a change in AI spend.",
+    tags: ["Usage & billing", "Console design"],
     path: "crusoe",
     images: [
       { src: crusoeImage, alt: "Crusoe cloud resource provisioning interface" },
@@ -359,6 +359,14 @@ export default function PortfolioLanding() {
                       View case study{" "}
                       <ArrowUpRight size={16} strokeWidth={1.5} />
                     </Link>
+                    {project.path === "crusoe" && (
+                      <Link
+                        className="case-link project-demo-link"
+                        href="/case-study/crusoe/#usage-to-cost"
+                      >
+                        See the billing walkthrough <ArrowUpRight size={16} />
+                      </Link>
+                    )}
                     {project.path === "trace" && (
                       <a
                         className="case-link project-demo-link"
