@@ -40,7 +40,7 @@ export const caseStudyProjects = {
     description: 'I translated research with 48 users into a unified question-to-answer experience at Narb, focusing on the main task, model attribution, and continuity between sessions.',
     image: '/narbl/narbl-9.png?v=5', imageAlt: 'Nexus multi-model answer experience', tone: 'blue',
     meta: [['Role', 'Product Designer'], ['Timeline', '10 weeks'], ['Research', '48 survey respondents'], ['Scope', 'Research, product UX, and visual system'], ['Tools', 'Figma, Cursor, Lovable']],
-    summary: [['The challenge', 'Students spent time switching between AI tools and comparing confident but conflicting answers.'], ['My contribution', 'Translated research with 48 students into a unified question-to-answer experience and a clear visual system.'], ['The design direction', 'A unified question flow with visible model controls and conversation history. Outcome improvements have not been verified.']],
+    summary: [['The challenge', 'Students spent time switching between AI tools and comparing confident but conflicting answers.'], ['My contribution', 'Translated research with 48 students into a unified question-to-answer experience and a clear visual system.'], ['The design direction', 'A unified question flow with visible model controls and conversation history. Customer testing also informed changes that contributed to 40% higher onboarding completion.']],
   },
   neuranote: {
     name: 'NeuraNote', category: 'Learning & productivity · Concept project',

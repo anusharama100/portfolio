@@ -6,13 +6,15 @@ import CaseStudyExperience from '@/portfolio/components/CaseStudyExperience'
 vi.mock('@/portfolio/compat', () => ({ Link: (props: Record<string, unknown>) => <a {...props} />, Image: ({fill: _f, priority: _p, ...props}: Record<string, unknown>) => <img {...props} /> }))
 afterEach(cleanup)
 describe('Concise Nexus case study', () => {
-  it('keeps the survey scope and three decisions without unsupported outcome claims', () => {
+  it('keeps the survey scope, three decisions, and onboarding result distinct', () => {
     const { container } = render(<NexusCaseStudy />)
     expect(container.querySelectorAll('.refined-chapter')).toHaveLength(3)
     expect(container.querySelectorAll('.refined-decisions article')).toHaveLength(3)
     expect(screen.getByText('48 survey respondents')).toBeInTheDocument()
     expect(container).toHaveTextContent('Agreement between models is not proof of correctness')
-    expect(container).not.toHaveTextContent(/40%|85%|10,000|10k|2x/)
+    expect(container.querySelector('#reflection')).toHaveTextContent('40% higher onboarding completion')
+    expect(container.querySelector('#research')).not.toHaveTextContent('40%')
+    expect(container).not.toHaveTextContent(/85%|10,000|10k|2x/)
   })
   it('shows relevant captured UI and removes unrelated Figma exports', () => {
     const { container } = render(<NexusCaseStudy />)

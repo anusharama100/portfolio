@@ -271,16 +271,22 @@ export default function CrusoeCaseStudy() {
   useCaseStudyMotion(motionRoot, activeProject)
 
   useEffect(() => {
-    const hash = window.location.hash.slice(1)
-    const project = crusoeProjects.find(project => project.id === hash || `crusoe-panel-${project.id}` === hash)
-    if (project) setActiveProject(project.id)
-    else if (hash.startsWith('crusoe-clean-')) setActiveProject('empty-state-system')
-    else if (hash.startsWith('crusoe-he-')) setActiveProject('heuristic-evaluation')
-    else if (hash.startsWith('crusoe-cost-')) setActiveProject('usage-to-cost')
+    const selectProjectFromHash = () => {
+      const hash = window.location.hash.slice(1)
+      const project = crusoeProjects.find(project => project.id === hash || `crusoe-panel-${project.id}` === hash)
+      initialHashScroll.current = true
+      if (project) setActiveProject(project.id)
+      else if (hash.startsWith('crusoe-clean-')) setActiveProject('empty-state-system')
+      else if (hash.startsWith('crusoe-he-')) setActiveProject('heuristic-evaluation')
+      else if (hash.startsWith('crusoe-cost-')) setActiveProject('usage-to-cost')
+    }
+    selectProjectFromHash()
+    window.addEventListener('hashchange', selectProjectFromHash)
+    return () => window.removeEventListener('hashchange', selectProjectFromHash)
   }, [])
 
   useEffect(() => {
-    // Honor an incoming deep link once, but never scroll when switching projects.
+    // Scroll for deep links while preserving the position for project buttons.
     if (!initialHashScroll.current) return
     const frame = window.requestAnimationFrame(() => {
       if (!initialHashScroll.current) return

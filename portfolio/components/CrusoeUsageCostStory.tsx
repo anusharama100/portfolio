@@ -2,7 +2,7 @@
 
 import { Image } from '@/portfolio/compat'
 import CrusoeCostWalkthrough from './CrusoeCostWalkthrough'
-import { CrusoeEvidenceChain, CrusoeProjectProcess, CrusoeProjectNextSteps, crusoeNarratives, usageToCostInsights } from './CrusoeStoryContent'
+import { CrusoeEvidenceChain, CrusoeProjectProcess, crusoeNarratives, usageToCostInsights } from './CrusoeStoryContent'
 
 const imageRoot = '/images/crusoe/usage-to-cost/story-screen-only'
 const questions = [
@@ -52,9 +52,12 @@ export default function CrusoeUsageCostStory() {
       <dl className="refined-facts crusoe-cost-brief" aria-label="Usage and billing project brief">
         <div><dt>The customer</dt><dd>A developer or team member investigating an unexpected AI usage or cost change.</dd></div>
         <div><dt>My contribution</dt><dd>Workflow mapping, information hierarchy, interaction design, connected prototype, and cross-functional review.</dd></div>
-        <div><dt>What I delivered</dt><dd>A proposed experience across Billing, Usage, Analytics, event logs, and account activity.</dd></div>
+        <div><dt>Prototype scope</dt><dd>A proposed experience across Billing, Usage, Analytics, event logs, and account activity.</dd></div>
       </dl>
-      <aside className="refined-note" aria-label="Design goal"><strong>Design goal</strong><p>Let a customer follow a cost question without rebuilding the comparison at every step.</p></aside>
+      <aside className="refined-note" aria-label="Design goal">
+        <strong>Design goal</strong>
+        <p>Let a customer follow a cost question without rebuilding the comparison at every step. They should be able to tell which product contributed to a change, which dates they are comparing, and what to inspect next.</p>
+      </aside>
       <section className="crusoe-clean-section crusoe-cost-section" aria-labelledby="crusoe-cost-problem-title">
         <div className="crusoe-clean-heading"><span>01 / Research &amp; framing</span><div><h3 id="crusoe-cost-problem-title">The customer had to assemble the explanation.</h3><p>I mapped the existing workflow across billing, usage, analytics, and logs. The recurring issue was continuity: each view held a useful fragment, but moving between them meant rebuilding scope and interpreting different measures.</p></div></div>
         <div className="crusoe-cost-flow-comparison" aria-label="Cost investigation before and after">
@@ -102,14 +105,23 @@ export default function CrusoeUsageCostStory() {
       </section>
 
       <section className="crusoe-clean-section crusoe-cost-section" aria-labelledby="crusoe-cost-decisions-title">
-        <div className="crusoe-clean-heading"><span>06 / Delivery &amp; evaluation</span><div><h3 id="crusoe-cost-decisions-title">Design the connections as carefully as the screens.</h3><p>My deliverable was the connected design and prototype, refined in cross-functional reviews. The engineering discussion needed to cover retained scope, comparable periods, available data, and recovery states—not just the appearance of each screen.</p></div></div>
+        <div className="crusoe-clean-heading">
+          <span>06 / Delivery &amp; evaluation</span>
+          <div>
+            <h3 id="crusoe-cost-decisions-title">What reached production, and what I would test next.</h3>
+            <p>I shipped designs and frontend code for a Usage &amp; Billing page and Console empty states. For the broader investigation shown here, I built a connected prototype and reviewed the scope, date comparisons, available data, and recovery states with product and engineering.</p>
+          </div>
+        </div>
         <dl className="crusoe-story-context crusoe-story-deliverables" aria-label="Usage-to-cost outcomes">
-          <div><dt>Delivered</dt><dd>A connected design and prototype spanning usage, billing, workload metrics, and logs</dd></div>
-          <div><dt>Design decisions</dt><dd>Progressive cost detail, explicit measurement units, and a route from overview to operational evidence</dd></div>
-          <div><dt>Outcome status</dt><dd>Prototype direction reviewed cross-functionally; customer impact has not been measured</dd></div>
+          <div><dt>Shipped</dt><dd>Usage &amp; Billing page and Console empty states, with implementation review and QA</dd></div>
+          <div><dt>Prototyped</dt><dd>A path from charges and usage to workload metrics, request logs, and account activity</dd></div>
+          <div><dt>Evaluation</dt><dd>Workflow analysis and cross-functional prototype review. Customer impact for the proposed flow is unmeasured.</dd></div>
         </dl>
         <div className="crusoe-cost-review" aria-label="Cross-functional review priorities"><h4>What I would check before release</h4><ul><li><strong>Period and pricing integrity.</strong> Reconcile line items, subtotals, and rates; distinguish partial from complete periods.</li><li><strong>Preserved context.</strong> Verify the selected project, model, and dates across each view; make scope changes visible.</li><li><strong>Unavailable evidence.</strong> Distinguish no activity from missing or delayed data, with a useful recovery action.</li></ul><p>The prototype captures use different sample dates and amounts. They establish the interaction direction, not a reconciled billing dataset or a verified production integration.</p></div>
-        <CrusoeProjectNextSteps story={crusoeNarratives['usage-to-cost']} />
+        <div className="crusoe-cost-review" aria-labelledby="crusoe-cost-measurement">
+          <h4 id="crusoe-cost-measurement">How I would measure a successful investigation</h4>
+          <p>I would ask customers who review cloud spend to walk through a recent cost change, then give them the same comparison task in the original workflow and the prototype. I would record whether they identified the right cost driver, kept the date and project scope straight, and chose an appropriate next step. Time to reach the answer and how often they rebuilt filters would show where the flow still slowed them down.</p>
+        </div>
       </section>
     </section>
   )
